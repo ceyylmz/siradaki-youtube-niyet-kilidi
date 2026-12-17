@@ -1,0 +1,11 @@
+{
+  "name": "siradaki-youtube-niyet-kilidi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YouTube için sınırlı aday havuzundan deterministik sıradaki video seçimi yapan System One karar katmanı.",
+  "scripts": {
+    "start": "npx serve dist",
+    "check": "node --check dist/app.js"
+  },
+  "license": "MIT"
+}

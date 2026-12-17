@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: siradaki-youtube-niyet-kilidi
+    runtime: static
+    buildCommand: echo "Statik site, derleme adimi yok"
+    staticPublishPath: ./dist
